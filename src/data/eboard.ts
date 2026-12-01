@@ -4,8 +4,9 @@ export type Officer = {
   id: string
   name: string
   role: string
-  degree: string
-  year: string
+  // Leave degree, year or photo out until we have them; the cards skip whatever is missing
+  degree?: string
+  year?: string
   email: string
   linkedin?: string
   photo?: string
@@ -14,12 +15,12 @@ export type Officer = {
 export const OFFICERS: Officer[] = [
   { id: 'president', name: 'Lauren Caraballo', role: 'President', degree: 'B.S. Mechanical Engineering', year: "'28", email: 'president@shpe.rpi.edu', photo: asset('images/eboard/president.jpg') },
   { id: 'vp', name: 'Pablo Semidey', role: 'Vice President', degree: 'B.S. Information Technology and Web Science', year: "'28", email: 'vice-president@shpe.rpi.edu', photo: asset('images/eboard/vp.jpg') },
-  { id: 'regional', name: 'Melissa Flores', role: 'Regional Representative', degree: 'Ph.D. Aerospace Engineering', year: "'28", email: 'regional-rep@shpe.rpi.edu', photo: asset('images/eboard/regional.jpg') },
-  { id: 'external', name: 'Sophia Meneses', role: 'External Secretary', degree: 'B.S. Chemical Engineering', year: "'29", email: 'external-secretary@shpe.rpi.edu', photo: asset('images/eboard/external.jpeg') },
-  { id: 'internal', name: 'Christopher Hernandez', role: 'Internal Secretary', degree: 'B.S. ITWS and Business Management', year: "'29", email: 'internal-secretary@shpe.rpi.edu', photo: asset('images/eboard/internal.jpg') },
+  { id: 'regional', name: 'Abigail Gutierrez', role: 'Regional Representative', degree: 'B.S. Biochemistry and Biophysics', year: "'29", email: 'regional-rep@shpe.rpi.edu', photo: asset('images/eboard/regional.jpg') },
+  { id: 'external', name: 'Isabel Reynoso', role: 'External Secretary', email: 'external-secretary@shpe.rpi.edu' }, // TODO: degree, year and photo
+  { id: 'internal', name: 'Sophia Meneses', role: 'Internal Secretary', degree: 'B.S. Chemical Engineering', year: "'29", email: 'internal-secretary@shpe.rpi.edu', photo: asset('images/eboard/internal.jpeg') },
   { id: 'treasurer', name: 'Carlos Mejia', role: 'Treasurer', degree: 'B.S. Electrical Engineering', year: "'29", email: 'treasurer@shpe.rpi.edu', photo: asset('images/eboard/treasurer.jpg') },
-  { id: 'corporate', name: 'Anthony Enriquez', role: 'Alumni and Corporate Rep', degree: 'B.S. Electrical Engineering', year: "'28", email: 'alumni-corporate@shpe.rpi.edu', photo: asset('images/eboard/corporate.jpg') },
-  { id: 'webmaster', name: 'Abigail Gutierrez', role: 'Webmaster', degree: 'B.S. Biochemistry and Biophysics', year: "'29", email: 'webmaster@shpe.rpi.edu', photo: asset('images/eboard/webmaster.jpg') },
+  { id: 'corporate', name: 'Melissa Flores', role: 'Alumni and Corporate Representative', degree: 'Ph.D. Aerospace Engineering', year: "'28", email: 'alumni-corporate@shpe.rpi.edu', photo: asset('images/eboard/corporate.jpg') },
+  { id: 'webmaster', name: 'Stephanie Cornier Espada', role: 'Webmaster', email: 'webmaster@shpe.rpi.edu' }, // TODO: degree, year and photo
   { id: 'freshman', name: 'Xavier Russo', role: 'Freshman Representative', degree: 'B.S. Mechanical Engineering', year: "'30", email: 'freshman-rep@shpe.rpi.edu', photo: asset('images/eboard/freshman.jpg') },
 ]
 

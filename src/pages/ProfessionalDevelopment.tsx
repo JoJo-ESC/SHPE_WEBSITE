@@ -22,7 +22,7 @@ const SCHOLARSHIPS = [
       <>
         Learn more and apply on the{' '}
         <a href={EXTERNAL.scholarshpe} {...ext}>
-          SHPE scholarships page
+          ScholarSHPE page
         </a>
         .
       </>
@@ -90,8 +90,9 @@ const CONFERENCES: Conference[] = [
     body: 'NILA takes place every summer and gives Executive Board members the skills to grow as leaders and build a stronger chapter. Members network with leaders from other chapters and become certified chapter leaders.',
     note: (
       <>
-        In summer 2026, SHPE-RPI sent its Fall 2026 Executive Board to NILA, including Webmaster{' '}
-        <strong>{officer('webmaster').name}</strong>. Vice President <strong>{officer('vp').name}</strong> also represented
+        {/* Names are written out because this is what happened that summer, whoever holds each role now */}
+        In summer 2026, SHPE-RPI sent its Fall 2026 Executive Board to NILA, including then-Webmaster{' '}
+        <strong>Abigail Gutierrez</strong>. Vice President <strong>Pablo Semidey</strong> also represented
         the chapter at the Presidents Summit. Learn more on the{' '}
         <a href={EXTERNAL.nila} {...ext}>
           NILA website

@@ -31,6 +31,7 @@ function Hero() {
 
 function OfficerCard({ o, email = true }: { o: Officer; email?: boolean }) {
   const [user, domain] = o.email.split('@')
+  const meta = [o.degree, o.year && `Class of ${o.year}`].filter(Boolean).join(' · ')
   return (
     <div className="officer">
       <div className="officer-photo">
@@ -39,9 +40,7 @@ function OfficerCard({ o, email = true }: { o: Officer; email?: boolean }) {
       <div className="officer-body">
         <p className="officer-role">{o.role}</p>
         <h3>{o.name}</h3>
-        <p className="officer-meta">
-          {o.degree} · Class of {o.year}
-        </p>
+        {meta && <p className="officer-meta">{meta}</p>}
         {email && (
           <a className="officer-mail" href={`mailto:${o.email}`} aria-label={`Email ${o.name} at ${o.email}`}>
             <Icon name="mail" size={13} />

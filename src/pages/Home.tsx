@@ -6,8 +6,8 @@ import { Icon, type IconName } from '../components/Icon'
 import { SocialLinks } from '../components/Layout'
 import { CheckList, SectionHead, SignupForm } from '../components/ui'
 import { useReveal } from '../components/useReveal'
-import { OFFICERS, officer } from '../data/eboard'
-import { asset, CONTACT, EXTERNAL, OUTREACH_PAGE_LIVE } from '../data/site'
+import { initials, OFFICERS, officer } from '../data/eboard'
+import { asset, CONTACT, EXTERNAL, OUTREACH_PAGE_LIVE, SOCIAL } from '../data/site'
 
 // `position` overrides the default crop (CSS object-position) for photos framed differently
 const SLIDES: { src: string; alt: string; position?: string }[] = [
@@ -115,11 +115,11 @@ const ABOUT_TABS = {
   ),
   'Our Vision': (
     <>
-      <p className="about-lead">
+      <p className="about-lead">Every GBM, workshop and outreach event at SHPE-Rensselaer moves us closer to one vision.</p>
+      <p>
         A world where Hispanics are highly valued and influential as the leading innovators, scientists, mathematicians
         and engineers.
       </p>
-      <p>Every GBM, workshop and outreach event at SHPE-Rensselaer moves us closer to it.</p>
     </>
   ),
   'Changing Lives Since 1974': (
@@ -186,7 +186,11 @@ function WhySHPE() {
           <p className="why-copy">
             SHPE is a family of dedicated students at RPI. We take pride in seeing the success of our members and greatly
             value the leaderSHPE that keeps our organization running. To get involved, check out our Upcoming Events
-            page. Feel free to contact an Executive Board member or send us a message. We always welcome new members!
+            page. Feel free to contact an Executive Board member or message us on{' '}
+            <a href={SOCIAL.instagram} target="_blank" rel="noreferrer" className="link-strong">
+              Instagram
+            </a>
+            {'. We always welcome new members!'}
           </p>
           <ul className="feature-list">
             {PILLARS.map((p) => (
@@ -312,7 +316,13 @@ function EboardPreview() {
         <ul className="eb-cards" data-reveal="stagger">
           {OFFICERS.map((o, n) => (
             <li key={o.id} className="eb-card" style={{ '--i': n } as CSSProperties}>
-              {o.photo && <img src={o.photo} alt="" loading="lazy" />}
+              {o.photo ? (
+                <img src={o.photo} alt="" loading="lazy" />
+              ) : (
+                <span className="eb-card-initials" aria-hidden="true">
+                  {initials(o.name)}
+                </span>
+              )}
               <div className="eb-card-body">
                 <h3>{o.name}</h3>
                 <p>{o.role}</p>

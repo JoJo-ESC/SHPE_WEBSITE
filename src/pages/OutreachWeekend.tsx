@@ -1,5 +1,5 @@
 import { useReveal } from '../components/useReveal'
-import { asset, CONTACT, SOCIAL } from '../data/site'
+import { asset, CONTACT, FORMS, SOCIAL } from '../data/site'
 
 // Last spring's flyers, shown whole since they're mostly text
 const FLYERS = [
@@ -28,9 +28,9 @@ export function OutreachWeekend() {
             Outreach <em>Weekend</em>
           </h1>
           <p className="lead">
-            A free three-day weekend at RPI, held from Friday, March 20, to Sunday, March 22, 2026, where high school students
-            from NYC and Westchester explored STEM through college-level challenges, professor workshops and leadership
-            activities.
+            A free three-day weekend at RPI where high school students from NYC and Westchester explore STEM through
+            college-level challenges, professor workshops and leadership activities. The next one runs from Friday, March
+            19, to Sunday, March 21, 2027.
           </p>
         </div>
       </section>
@@ -63,10 +63,14 @@ export function OutreachWeekend() {
       <section className="section bg-mist">
         <div className="container ow-upcoming" data-reveal>
           <h2 className="h2">
-            Next Up: <em>Spring 2027</em>
+            Next Up: <em>March 19–21, 2027</em>
           </h2>
           <p>
-            Dates, student registration and host applications are coming soon. Follow{' '}
+            Outreach Weekend 2027 runs from Friday, March 19, to Sunday, March 21. RPI students can{' '}
+            <a href={FORMS.outreachCommittee} target="_blank" rel="noreferrer" className="link-strong">
+              apply to the planning committee
+            </a>{' '}
+            by December 6. Student registration and host applications are coming soon. Follow{' '}
             <a href={SOCIAL.outreachInstagram} target="_blank" rel="noreferrer" className="link-strong">
               @shperpioutreach
             </a>{' '}

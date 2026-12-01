@@ -69,7 +69,7 @@ function CalendarSection() {
                   <dt>General body meetings</dt>
                   <dd>6:30–9 PM, every other week</dd>
                   <dt>Study Jams</dt>
-                  <dd>7–9 PM, every week</dd>
+                  <dd>7–9 PM, every Monday</dd>
                 </dl>
               </div>
             </div>

@@ -27,13 +27,12 @@ export const FORMS = {
   resume: 'https://docs.google.com/forms/d/e/1FAIpQLSfgmthJ9S16uKMbrCETyHyQpNQ7Oc_LlNpYw_pwLhB9GDVwzQ/viewform',
   reimbursement: 'https://docs.google.com/forms/d/e/1FAIpQLSfBx1W1tqf9oFMW-j3hfUR8AOAyIxhm9uQlviRxrJuQZxCNdA/viewform',
   committee: 'https://docs.google.com/forms/d/e/1FAIpQLSfyCpl1YrmHVIgtfuh8WknGh57dYhBnzb8gwaVa7zxuzOcteQ/viewform',
+  outreachCommittee: 'https://docs.google.com/forms/d/1KurTouYRPEmDAvRuijpS7FQc9oFu83Ud3ygwuncJfzE/viewform', // 2027 planning committee, due Dec 6, 2026
   outreachRegistration: '#', // TODO: 2027 Outreach Weekend form, then change the card's "Coming soon" tag
   outreachHost: '#', // TODO: 2027 Outreach Weekend form, then change the card's "Coming soon" tag
 }
 
 export const DOCS = {
-  // Hosted on the chapter Linktree. The file URL changes each time a new month is uploaded there.
-  calendar: 'https://ugc.production.linktr.ee/564c7d0b-360b-450f-8bd5-18c40796fc9e_2026-2027-Member-Calendar.pdf',
   solicitation: 'https://shpe.rpi.edu/uploads/1/2/8/2/12827229/2026-2027_corporate_solicitation_packet.pdf',
   constitution: 'https://shpe.rpi.edu/uploads/1/2/8/2/12827229/shpe-constitution.pdf',
 }
@@ -46,7 +45,7 @@ export const CREDIT = {
 
 export const EXTERNAL = {
   national: 'https://shpe.org',
-  scholarshpe: 'https://shpe.org/students/scholarships/',
+  scholarshpe: 'https://shpe.org/engage/programs/scholarshpe/',
   henaac: 'https://www.greatmindsinstem.org',
   nila: 'https://shpe.org/engage/events/nila/',
   globalFoundries: 'https://gf.com',
